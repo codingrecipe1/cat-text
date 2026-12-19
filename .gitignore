@@ -1,0 +1,6 @@
+__pycache__/
+models/
+data/e1/
+data/e2/
+data/e3/
+.DS_Store

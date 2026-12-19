@@ -1,0 +1,26 @@
+{
+ "n_total": 201295,
+ "n_valid": 201295,
+ "n_sample": 20000,
+ "items": [
+  "cleanliness",
+  "value",
+  "location",
+  "rooms",
+  "sleep_quality"
+ ],
+ "item_means": [
+  4.287,
+  3.99,
+  4.465,
+  4.038,
+  4.137
+ ],
+ "share_all_same": 0.2552,
+ "share_all5": 0.2175,
+ "text_chars_median": 651.5,
+ "text_words_median": 119.0,
+ "item_corr_min": 0.4380652558997644,
+ "item_corr_max": 0.7603443400733796,
+ "overall_mean": 4.0617
+}
